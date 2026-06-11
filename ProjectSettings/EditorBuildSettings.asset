@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu 0.unity
+    guid: 6c42a3c2598b603448e4fd308a5d646c
+  - enabled: 1
+    path: Assets/Scenes/Menu 1.unity
+    guid: cea72113d00d2a74ba4c8ea821857927
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 87c1583a869f1ab4bb8fc3731254f2d0,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 0cd6d3c67642e9848a899c2d3707fdb6,
+      type: 2}
